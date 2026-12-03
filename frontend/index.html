@@ -1,0 +1,118 @@
+\<!DOCTYPE html>
+
+\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<meta name="description" content="Docker Multi-Network Application Architecture Dashboard">     \<title>Docker Networking | Application Dashboard\</title>     \<link rel="stylesheet" href="style.css"> \</head> \<body>
+
+```
+<nav class="navbar">
+    <div class="logo">Docker<span>Network</span></div>
+    <div class="nav-status">
+        <span class="status-dot"></span>
+        System Dashboard
+    </div>
+</nav>
+
+<main class="container">
+
+    <section class="hero">
+        <p class="eyebrow">DOCKER NETWORKING PROJECT</p>
+        <h1>Multi-Network<br><span>Application Architecture</span></h1>
+        <p class="hero-description">
+            A containerized application demonstrating Docker bridge networks,
+            service communication, network isolation and reverse proxy architecture.
+        </p>
+        <div class="hero-buttons">
+            <a href="#services" class="btn-primary">Explore Services</a>
+            <a href="#architecture" class="btn-secondary">View Architecture</a>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">APPLICATION STATUS</p>
+                <h2>Container Services</h2>
+            </div>
+            <span class="live-badge">LIVE DASHBOARD</span>
+        </div>
+
+        <div class="service-grid">
+
+            <article class="service-card">
+                <div class="service-icon">🌐</div>
+                <h3>Frontend</h3>
+                <p>Nginx web server serving the application interface.</p>
+                <span class="service-status">Frontend Ready</span>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">⚙️</div>
+                <h3>Backend API</h3>
+                <p>Python Flask REST API for application processing.</p>
+                <span class="service-status pending">Coming Soon</span>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">🗄️</div>
+                <h3>PostgreSQL</h3>
+                <p>Database service for persistent application storage.</p>
+                <span class="service-status pending">Coming Soon</span>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">🔀</div>
+                <h3>Nginx Gateway</h3>
+                <p>Reverse proxy connecting frontend and backend networks.</p>
+                <span class="service-status pending">Coming Soon</span>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="architecture" class="section architecture-section">
+        <p class="eyebrow">NETWORK DESIGN</p>
+        <h2>Application Architecture</h2>
+
+        <div class="architecture">
+
+            <div class="network-box frontend-network">
+                <h3>Frontend Network</h3>
+                <p>Custom Bridge Network</p>
+                <div class="node">Frontend Container</div>
+                <div class="node">Nginx Gateway</div>
+            </div>
+
+            <div class="connection">⇄</div>
+
+            <div class="network-box backend-network">
+                <h3>Backend Network</h3>
+                <p>Custom Bridge Network</p>
+                <div class="node">Nginx Gateway</div>
+                <div class="node">Flask API</div>
+                <div class="node">PostgreSQL</div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="info-section">
+        <h2>What This Project Demonstrates</h2>
+        <ul>
+            <li>Custom Docker Bridge Networks</li>
+            <li>Container-to-Container Communication</li>
+            <li>Docker Internal DNS Resolution</li>
+            <li>Network Isolation and Security</li>
+            <li>Docker Compose Orchestration</li>
+            <li>Nginx Reverse Proxy Architecture</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>Docker Multi-Network Application Architecture</p>
+    <p>Built for Learning Docker Networking</p>
+</footer>
+```
+
+\</body>
+\</html>
